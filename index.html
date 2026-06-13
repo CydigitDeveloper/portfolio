@@ -6,7 +6,7 @@
     <meta name="description" content="Mahmocan Başar - Oyun Geliştirici Portfolio. Yaratıcı ve etkileyici oyun projeleri.">
     <meta name="keywords" content="oyun geliştirici, game developer, portfolio, indie game, Mahmocan Başar, Unity, C#">
     <meta name="author" content="Mahmocan Başar">
-    <title data-tr="Mahmocan Başar | Oyun Geliştirici" data-en="Mahmocan Başar | Game Developer">Mahmocan Başar | Oyun Geliştirici</title>
+    <title>Mahmocan Başar | Game Developer</title>
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,14 +23,12 @@
             <a href="#hero" class="nav-logo">
                 <span class="logo-bracket">&lt;</span>MB<span class="logo-bracket">/&gt;</span>
             </a>
-            <div class="nav-links">
-                <a href="#about" class="nav-link" data-tr="Hakkımda" data-en="About">Hakkımda</a>
-                <a href="#featured-game" class="nav-link nav-link-featured" data-tr="Öne Çıkan" data-en="Featured">Öne Çıkan</a>
-                <a href="#skills" class="nav-link" data-tr="Yetenekler" data-en="Skills">Yetenekler</a>
-                <a href="#projects" class="nav-link" data-tr="Projeler" data-en="Projects">Projeler</a>
-                <a href="#contact" class="nav-link" data-tr="İletişim" data-en="Contact">İletişim</a>
-            </div>
-            <button id="lang-toggle" class="btn-lang" title="Toggle Language">EN</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about" class="nav-link">Hakkımda</a></li>
+                <li><a href="#skills" class="nav-link">Yetenekler</a></li>
+                <li><a href="#projects" class="nav-link">Projeler</a></li>
+                <li><a href="#contact" class="nav-link">İletişim</a></li>
+            </ul>
             <button class="nav-toggle" id="nav-toggle" aria-label="Menüyü aç/kapat">
                 <span class="hamburger"></span>
             </button>
@@ -42,47 +40,43 @@
         <div class="hero-content">
             <div class="hero-badge">
                 <span class="badge-dot"></span>
-                <span data-tr="Yeni projelere ve iş fırsatlarına açığım" data-en="Open to new projects and opportunities">Yeni projelere ve iş fırsatlarına açığım</span>
+                <span>Yeni projelere ve iş fırsatlarına açığım</span>
             </div>
             <h1 class="hero-title">
-                <span class="hero-greeting" data-tr="Merhaba, ben" data-en="Hello, I am">Merhaba, ben</span>
+                <span class="hero-greeting">Merhaba, ben</span>
                 <span class="hero-name">Mahmocan Başar</span>
                 <span class="hero-role" id="typed-text"></span>
                 <span class="typed-cursor">|</span>
             </h1>
-            <p class="hero-description" data-tr="Yaratıcı oyun deneyimleri tasarlayan ve geliştiren bir oyun geliştiriciyim. Kod ile hikaye anlatmayı, sistemler kurmayı ve yeni dünyalar inşa etmeyi seviyorum." data-en="I am a game developer designing and developing creative game experiences. I love storytelling through code, building systems, and constructing new worlds.">
+            <p class="hero-description">
                 Yaratıcı oyun deneyimleri tasarlayan ve geliştiren bir oyun geliştiriciyim. 
                 Kod ile hikaye anlatmayı, sistemler kurmayı ve yeni dünyalar inşa etmeyi seviyorum.
             </p>
             <div class="hero-cta">
                 <a href="#projects" class="btn btn-primary">
-                    <span data-tr="Projelerimi Gör" data-en="View Projects">Projelerimi Gör</span>
+                    <span>Projelerimi Gör</span>
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M5 12h14M12 5l7 7-7 7"/>
                     </svg>
                 </a>
                 <a href="#contact" class="btn btn-ghost">
-                    <span data-tr="İletişime Geç" data-en="Get in Touch">İletişime Geç</span>
-                </a>
-                <a href="assets/cv.pdf" class="btn btn-ghost" download>
-                    <span data-tr="CV İndir" data-en="Download CV">CV İndir</span>
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <span>İletişime Geç</span>
                 </a>
             </div>
             <div class="hero-stats">
                 <div class="stat">
                     <span class="stat-number" data-target="8">0</span><span class="stat-plus">+</span>
-                    <span class="stat-label" data-tr="Proje" data-en="Projects">Proje</span>
+                    <span class="stat-label">Proje</span>
                 </div>
                 <div class="stat-divider"></div>
                 <div class="stat">
                     <span class="stat-number" data-target="6">0</span><span class="stat-plus">+</span>
-                    <span class="stat-label" data-tr="Yıl Deneyim" data-en="Years Experience">Yıl Deneyim</span>
+                    <span class="stat-label">Yıl Deneyim</span>
                 </div>
                 <div class="stat-divider"></div>
                 <div class="stat">
                     <span class="stat-number" data-target="2">0</span>
-                    <span class="stat-label" data-tr="Ana Teknoloji" data-en="Core Tech">Ana Teknoloji</span>
+                    <span class="stat-label">Ana Teknoloji</span>
                 </div>
             </div>
         </div>
@@ -90,7 +84,7 @@
             <div class="mouse">
                 <div class="mouse-wheel"></div>
             </div>
-            <span data-tr="Aşağı Kaydır" data-en="Scroll Down">Aşağı Kaydır</span>
+            <span>Aşağı Kaydır</span>
         </div>
     </section>
 
@@ -98,8 +92,8 @@
     <section id="about" class="section about">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag" data-tr="&lt;hakkımda&gt;" data-en="&lt;about&gt;">&lt;hakkımda&gt;</span>
-                <h2 class="section-title" data-tr="Ben Kimim?" data-en="Who am I?">Ben Kimim?</h2>
+                <span class="section-tag">&lt;hakkımda&gt;</span>
+                <h2 class="section-title">Ben Kimim?</h2>
                 <div class="section-line"></div>
             </div>
             <div class="about-grid">
@@ -110,63 +104,30 @@
                     <div class="about-image-decoration"></div>
                 </div>
                 <div class="about-content">
-                    <h3 class="about-subtitle"><span data-tr="Oyun Geliştirici" data-en="Game Developer">Oyun Geliştirici</span> <span class="accent">&</span> <span data-tr="Sistem Programcısı" data-en="System Programmer">Sistem Programcısı</span></h3>
-                    <p class="about-text" data-tr="Kırklareli Üniversitesi'nde Bilgisayar Programcılığı eğitimimi tamamlamak üzereyim. 6 yıllık programlama ve geliştirme tecrübemle, oyun geliştirme dünyasında sağlam, optimize ve etkileyici deneyimler yaratmaya odaklanıyorum." data-en="I am about to complete my Computer Programming degree at Kırklareli University. With 6 years of programming and development experience, I focus on creating solid, optimized, and impressive experiences in the game development world.">
+                    <h3 class="about-subtitle">Oyun Geliştirici <span class="accent">&</span> Sistem Programcısı</h3>
+                    <p class="about-text">
                         Kırklareli Üniversitesi'nde Bilgisayar Programcılığı eğitimimi tamamlamak üzereyim. 6 yıllık programlama ve geliştirme tecrübemle, oyun geliştirme dünyasında sağlam, optimize ve etkileyici deneyimler yaratmaya odaklanıyorum.
                     </p>
-                    <p class="about-text" data-tr="Özellikle Unity ve C# üzerinde yoğunlaşarak, kompleks oyun mekanikleri, yapay zeka davranışları ve multiplayer sistemler üzerine çalışıyorum. Game Jam'lerin getirdiği kısıtlı zamanda yenilikçi fikirler üretme dinamiğini çok seviyorum." data-en="Focusing mainly on Unity and C#, I work on complex game mechanics, AI behaviors, and multiplayer systems. I love the dynamic of generating innovative ideas in the limited time of Game Jams.">
+                    <p class="about-text">
                         Özellikle Unity ve C# üzerinde yoğunlaşarak, kompleks oyun mekanikleri, yapay zeka davranışları ve multiplayer sistemler üzerine çalışıyorum. Game Jam'lerin getirdiği kısıtlı zamanda yenilikçi fikirler üretme dinamiğini çok seviyorum.
                     </p>
                     <div class="about-details">
                         <div class="detail-item">
                             <span class="detail-icon">📍</span>
-                            <span class="detail-text" data-tr="İstanbul, Türkiye" data-en="Istanbul, Turkey">İstanbul, Türkiye</span>
+                            <span class="detail-text">İstanbul, Türkiye</span>
                         </div>
                         <div class="detail-item">
                             <span class="detail-icon">🎓</span>
-                            <span class="detail-text" data-tr="Kırklareli Üniversitesi" data-en="Kirklareli University">Kırklareli Üniversitesi</span>
+                            <span class="detail-text">Kırklareli Üniversitesi</span>
                         </div>
                         <div class="detail-item">
                             <span class="detail-icon">💻</span>
-                            <span class="detail-text" data-tr="Bilgisayar Programcılığı" data-en="Computer Programming">Bilgisayar Programcılığı</span>
+                            <span class="detail-text">Bilgisayar Programcılığı</span>
                         </div>
                         <div class="detail-item">
                             <span class="detail-icon">💼</span>
-                            <span class="detail-text">
-                                <span class="availability-badge">
-                                    <span class="pulse-dot"></span> <span data-tr="Şu an müsaitim" data-en="Currently Available">Şu an müsaitim</span>
-                                </span>
-                            </span>
+                            <span class="detail-text">Yeni fırsatlara açık</span>
                         </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Featured Steam Game Section -->
-    <section id="featured-game" class="section featured-game">
-        <div class="container">
-            <div class="featured-card">
-                <div class="featured-image-wrapper">
-                    <img src="assets/WeAreSoCooked.jpg" alt="WE ARE SO COOKED" onerror="this.src='https://via.placeholder.com/800x450/0f172a/ffffff?text=WE+ARE+SO+COOKED'">
-                    <div class="steam-badge" data-tr="🚀 Steam'de Yakında" data-en="🚀 Coming to Steam">🚀 Steam'de Yakında</div>
-                </div>
-                <div class="featured-content">
-                    <span class="featured-studio">Mergen Studios</span>
-                    <h2 class="featured-title">WE ARE SO COOKED</h2>
-                    <div class="featured-tags">
-                        <span class="f-tag">CO-OP</span>
-                        <span class="f-tag">Cozy</span>
-                        <span class="f-tag">Steam</span>
-                    </div>
-                    <p class="featured-desc" data-tr="Arkadaşlarınla koordineli şekilde malzemeleri yönetip cadı kazanında büyülü tarifler hazırladığın co-op, cozy bir oyun. Mergen Studios bünyesinde geliştirilen ilk Steam projesi." data-en="A cozy co-op game where you coordinate with friends to manage ingredients and brew magical recipes in a witch's cauldron. The first Steam project developed under Mergen Studios.">Arkadaşlarınla koordineli şekilde malzemeleri yönetip cadı kazanında büyülü tarifler hazırladığın co-op, cozy bir oyun. Mergen Studios bünyesinde geliştirilen ilk Steam projesi.</p>
-                    <div class="featured-actions">
-                        <a href="#" class="btn btn-wishlist">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
-                            <span data-tr="İstek Listesine Ekle" data-en="Wishlist on Steam">İstek Listesine Ekle</span>
-                        </a>
-                        <span class="role-label" data-tr="Rol: Geliştirici" data-en="Role: Developer">Rol: Geliştirici</span>
                     </div>
                 </div>
             </div>
@@ -177,10 +138,10 @@
     <section id="skills" class="section skills">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag" data-tr="&lt;yetenekler&gt;" data-en="&lt;skills&gt;">&lt;yetenekler&gt;</span>
-                <h2 class="section-title" data-tr="Uzmanlık Alanlarım" data-en="My Expertise">Uzmanlık Alanlarım</h2>
+                <span class="section-tag">&lt;yetenekler&gt;</span>
+                <h2 class="section-title">Uzmanlık Alanlarım</h2>
                 <div class="section-line"></div>
-                <p class="section-subtitle" data-tr="Oyun geliştirmede gücümü odaklı ve derinlemesine uzmanlıktan alıyorum." data-en="I draw my strength in game development from focused and deep expertise.">Oyun geliştirmede gücümü odaklı ve derinlemesine uzmanlıktan alıyorum.</p>
+                <p class="section-subtitle">Oyun geliştirmede gücümü odaklı ve derinlemesine uzmanlıktan alıyorum.</p>
             </div>
             
             <div class="skills-grid focused-skills">
@@ -194,15 +155,15 @@
                     </div>
                     <div class="skill-items">
                         <div class="skill-item" data-level="85">
-                            <span class="skill-name"><span data-tr="Genel Motor Hakimiyeti" data-en="General Engine Mastery">Genel Motor Hakimiyeti</span> <span class="skill-percent" data-tr="Yetkin" data-en="Proficient">Yetkin</span></span>
+                            <span class="skill-name">Genel Motor Hakimiyeti <span class="skill-percent">İleri</span></span>
                             <div class="skill-bar"><div class="skill-fill" style="--fill-width: 85%"></div></div>
                         </div>
                         <div class="skill-item" data-level="80">
-                            <span class="skill-name">Multiplayer Sistemler (NGO) <span class="skill-percent" data-tr="Yetkin" data-en="Proficient">Yetkin</span></span>
+                            <span class="skill-name">Multiplayer Sistemler (NGO) <span class="skill-percent">İleri</span></span>
                             <div class="skill-bar"><div class="skill-fill" style="--fill-width: 80%"></div></div>
                         </div>
                         <div class="skill-item" data-level="75">
-                            <span class="skill-name"><span data-tr="Fizik & Active Ragdoll" data-en="Physics & Active Ragdoll">Fizik & Active Ragdoll</span> <span class="skill-percent" data-tr="Gelişiyor" data-en="Improving">Gelişiyor</span></span>
+                            <span class="skill-name">Fizik & Active Ragdoll <span class="skill-percent">Orta-İleri</span></span>
                             <div class="skill-bar"><div class="skill-fill" style="--fill-width: 75%"></div></div>
                         </div>
                     </div>
@@ -214,19 +175,19 @@
                         <div class="skill-icon-wrapper">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
                         </div>
-                        <h3 data-tr="C# Programlama" data-en="C# Programming">C# Programlama</h3>
+                        <h3>C# Programlama</h3>
                     </div>
                     <div class="skill-items">
                         <div class="skill-item" data-level="85">
-                            <span class="skill-name"><span data-tr="Oyun Mekanikleri & Sistem" data-en="Game Mechanics & System">Oyun Mekanikleri & Sistem</span> <span class="skill-percent" data-tr="Yetkin" data-en="Proficient">Yetkin</span></span>
+                            <span class="skill-name">Oyun Mekanikleri & Sistem <span class="skill-percent">İleri</span></span>
                             <div class="skill-bar"><div class="skill-fill" style="--fill-width: 85%"></div></div>
                         </div>
                         <div class="skill-item" data-level="80">
-                            <span class="skill-name"><span data-tr="Yapay Zeka (NPC)" data-en="AI (NPC)">Yapay Zeka (NPC)</span> <span class="skill-percent" data-tr="Yetkin" data-en="Proficient">Yetkin</span></span>
+                            <span class="skill-name">Yapay Zeka (NPC) <span class="skill-percent">İleri</span></span>
                             <div class="skill-bar"><div class="skill-fill" style="--fill-width: 80%"></div></div>
                         </div>
                         <div class="skill-item" data-level="70">
-                            <span class="skill-name"><span data-tr="Optimizasyon & Mimari" data-en="Optimization & Architecture">Optimizasyon & Mimari</span> <span class="skill-percent" data-tr="Gelişiyor" data-en="Improving">Gelişiyor</span></span>
+                            <span class="skill-name">Optimizasyon & Mimari <span class="skill-percent">Orta-İleri</span></span>
                             <div class="skill-bar"><div class="skill-fill" style="--fill-width: 70%"></div></div>
                         </div>
                     </div>
@@ -239,22 +200,15 @@
     <section id="projects" class="section projects">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag" data-tr="&lt;projeler&gt;" data-en="&lt;projects&gt;">&lt;projeler&gt;</span>
-                <h2 class="section-title" data-tr="Neler Geliştirdim?" data-en="What have I built?">Neler Geliştirdim?</h2>
+                <span class="section-tag">&lt;projeler&gt;</span>
+                <h2 class="section-title">Neler Geliştirdim?</h2>
                 <div class="section-line"></div>
             </div>
             
-            <div class="project-filters">
-                <button class="filter-btn active" data-filter="all" data-tr="Tümü" data-en="All">Tümü</button>
-                <button class="filter-btn" data-filter="gamejam">🎮 Game Jam</button>
-                <button class="filter-btn" data-filter="system" data-tr="⚙️ Sistem / Tool" data-en="⚙️ System / Tool">⚙️ Sistem / Tool</button>
-                <button class="filter-btn" data-filter="game" data-tr="🕹️ Oyun" data-en="🕹️ Game">🕹️ Oyun</button>
-            </div>
-
             <div class="projects-grid">
                 
                 <!-- Motif -->
-                <article class="project-card" data-category="gamejam">
+                <article class="project-card" data-category="game">
                     <div class="project-image">
                         <img src="assets/motif.jpeg" alt="Motif" class="project-img">
                         <div class="project-overlay">
@@ -265,28 +219,17 @@
                     </div>
                     <div class="project-info">
                         <span class="project-category-tag">🎮 Game Jam (48 Saat)</span>
-                        <div class="gamejam-badge" data-tr="🏆 Sonuç: —" data-en="🏆 Result: —">🏆 Sonuç: —</div>
                         <h3 class="project-title">Motif</h3>
-                        <p class="project-desc" data-tr="TurkicJam26 kapsamında kısıtlı sürede geliştirilmiş yenilikçi oyun projesi." data-en="Innovative game project developed in limited time during TurkicJam26.">TurkicJam26 kapsamında kısıtlı sürede geliştirilmiş yenilikçi oyun projesi.</p>
-                        <details class="project-details">
-                            <summary data-tr="Detaylar" data-en="Details">Detaylar</summary>
-                            <div class="details-content">
-                                <strong data-tr="Ne öğrendim?" data-en="What I learned?">Ne öğrendim?</strong>
-                                <p data-tr="[Buraya ne öğrendiğinizi yazabilirsiniz]" data-en="[Write what you learned here]">[Buraya ne öğrendiğinizi yazabilirsiniz]</p>
-                                <strong data-tr="Teknik zorluk:" data-en="Technical challenge:">Teknik zorluk:</strong>
-                                <p data-tr="[Buraya teknik zorlukları yazabilirsiniz]" data-en="[Write technical challenges here]">[Buraya teknik zorlukları yazabilirsiniz]</p>
-                            </div>
-                        </details>
+                        <p class="project-desc">TurkicJam26 kapsamında kısıtlı sürede geliştirilmiş yenilikçi oyun projesi.</p>
                         <div class="project-tech">
                             <span class="tech-tag">Unity</span>
                             <span class="tech-tag">C#</span>
                         </div>
-                        <div class="itch-stats"><span title="Görüntülenme">👁️ —</span> <span title="İndirme">⬇️ —</span></div>
                     </div>
                 </article>
 
                 <!-- Ghosted -->
-                <article class="project-card" data-category="gamejam">
+                <article class="project-card" data-category="game">
                     <div class="project-image">
                         <img src="assets/ghosted.png" alt="Ghosted" class="project-img">
                         <div class="project-overlay">
@@ -297,30 +240,17 @@
                     </div>
                     <div class="project-info">
                         <span class="project-category-tag">🎮 Game Jam (48 Saat)</span>
-                        <div class="gamejam-badge" data-tr="🏆 Sonuç: —" data-en="🏆 Result: —">🏆 Sonuç: —</div>
                         <h3 class="project-title">Ghosted</h3>
-                        <p class="project-desc" data-tr="Ruhunu bedeninden ayırıp zindan boyunca ilerlettiğin 2D puzzle-platform oyunu. Büyücünün bedeni geride kalırken yalnızca ruhuyla tuzakları ve engelleri aşmaya çalışıyorsun." data-en="A 2D puzzle-platform game where you separate your soul from your body and advance through the dungeon. While the wizard's body is left behind, you try to overcome traps and obstacles with only your soul.">Ruhunu bedeninden ayırıp zindan boyunca ilerlettiğin 2D puzzle-platform oyunu. Büyücünün bedeni geride kalırken yalnızca ruhuyla tuzakları ve engelleri aşmaya çalışıyorsun.</p>
-                        <details class="project-details">
-                            <summary data-tr="Detaylar" data-en="Details">Detaylar</summary>
-                            <div class="details-content">
-                                <strong data-tr="Ne öğrendim?" data-en="What I learned?">Ne öğrendim?</strong>
-                                <p data-tr="[Buraya ne öğrendiğinizi yazabilirsiniz]" data-en="[Write what you learned here]">[Buraya ne öğrendiğinizi yazabilirsiniz]</p>
-                                <strong data-tr="Teknik zorluk:" data-en="Technical challenge:">Teknik zorluk:</strong>
-                                <p data-tr="[Buraya teknik zorlukları yazabilirsiniz]" data-en="[Write technical challenges here]">[Buraya teknik zorlukları yazabilirsiniz]</p>
-                            </div>
-                        </details>
+                        <p class="project-desc">JamStickJam maratonunda geliştirilmiş, dinamik oyun deneyimi sunan proje.</p>
                         <div class="project-tech">
                             <span class="tech-tag">Unity</span>
                             <span class="tech-tag">C#</span>
-                            <span class="tech-tag">2D</span>
-                            <span class="tech-tag">Puzzle-Platform</span>
                         </div>
-                        <div class="itch-stats"><span title="Görüntülenme">👁️ —</span> <span title="İndirme">⬇️ —</span></div>
                     </div>
                 </article>
 
                 <!-- Pople -->
-                <article class="project-card" data-category="system">
+                <article class="project-card" data-category="prototype">
                     <div class="project-image">
                         <img src="assets/pople.jpg" alt="Pople" class="project-img">
                         <div class="project-overlay">
@@ -330,18 +260,9 @@
                         </div>
                     </div>
                     <div class="project-info">
-                        <span class="project-category-tag" data-tr="⚙️ Sistem / Multiplayer (2025)" data-en="⚙️ System / Multiplayer (2025)">⚙️ Sistem / Multiplayer (2025)</span>
+                        <span class="project-category-tag">⚙️ Sistem / Multiplayer (2025)</span>
                         <h3 class="project-title">Pople</h3>
-                        <p class="project-desc" data-tr="Active Ragdoll fizikleri ve multiplayer sistemlerini birleştiren, ağ üzerinden dinamik karakter hareketleri sunan gelişmiş bir proje." data-en="An advanced project combining Active Ragdoll physics and multiplayer systems, offering dynamic character movements over the network.">Active Ragdoll fizikleri ve multiplayer sistemlerini birleştiren, ağ üzerinden dinamik karakter hareketleri sunan gelişmiş bir proje.</p>
-                        <details class="project-details">
-                            <summary data-tr="Detaylar" data-en="Details">Detaylar</summary>
-                            <div class="details-content">
-                                <strong data-tr="Ne öğrendim?" data-en="What I learned?">Ne öğrendim?</strong>
-                                <p data-tr="[Buraya ne öğrendiğinizi yazabilirsiniz]" data-en="[Write what you learned here]">[Buraya ne öğrendiğinizi yazabilirsiniz]</p>
-                                <strong data-tr="Teknik zorluk:" data-en="Technical challenge:">Teknik zorluk:</strong>
-                                <p data-tr="[Buraya teknik zorlukları yazabilirsiniz]" data-en="[Write technical challenges here]">[Buraya teknik zorlukları yazabilirsiniz]</p>
-                            </div>
-                        </details>
+                        <p class="project-desc">Active Ragdoll fizikleri ve multiplayer sistemlerini birleştiren, ağ üzerinden dinamik karakter hareketleri sunan gelişmiş bir proje.</p>
                         <div class="project-tech">
                             <span class="tech-tag">Unity</span>
                             <span class="tech-tag">C#</span>
@@ -352,7 +273,7 @@
                 </article>
 
                 <!-- Multiplayer System -->
-                <article class="project-card" data-category="system">
+                <article class="project-card" data-category="tool">
                     <div class="project-image">
                         <img src="assets/multiplayer-system.png" alt="Multiplayer System" class="project-img">
                         <div class="project-overlay">
@@ -362,18 +283,9 @@
                         </div>
                     </div>
                     <div class="project-info">
-                        <span class="project-category-tag" data-tr="🛠️ Sistem (2024)" data-en="🛠️ System (2024)">🛠️ Sistem (2024)</span>
+                        <span class="project-category-tag">🛠️ Sistem (2024)</span>
                         <h3 class="project-title">Multiplayer System</h3>
-                        <p class="project-desc" data-tr="NGO (Netcode for GameObjects) mimarisi üzerine kurulu, Lobby ve Relay özellikleriyle tam entegre ölçeklenebilir multiplayer altyapısı." data-en="A scalable multiplayer infrastructure built on NGO architecture, fully integrated with Lobby and Relay features.">NGO (Netcode for GameObjects) mimarisi üzerine kurulu, Lobby ve Relay özellikleriyle tam entegre ölçeklenebilir multiplayer altyapısı.</p>
-                        <details class="project-details">
-                            <summary data-tr="Detaylar" data-en="Details">Detaylar</summary>
-                            <div class="details-content">
-                                <strong data-tr="Ne öğrendim?" data-en="What I learned?">Ne öğrendim?</strong>
-                                <p data-tr="[Buraya ne öğrendiğinizi yazabilirsiniz]" data-en="[Write what you learned here]">[Buraya ne öğrendiğinizi yazabilirsiniz]</p>
-                                <strong data-tr="Teknik zorluk:" data-en="Technical challenge:">Teknik zorluk:</strong>
-                                <p data-tr="[Buraya teknik zorlukları yazabilirsiniz]" data-en="[Write technical challenges here]">[Buraya teknik zorlukları yazabilirsiniz]</p>
-                            </div>
-                        </details>
+                        <p class="project-desc">NGO (Netcode for GameObjects) mimarisi üzerine kurulu, Lobby ve Relay özellikleriyle tam entegre ölçeklenebilir multiplayer altyapısı.</p>
                         <div class="project-tech">
                             <span class="tech-tag">Unity</span>
                             <span class="tech-tag">C#</span>
@@ -394,18 +306,9 @@
                         </div>
                     </div>
                     <div class="project-info">
-                        <span class="project-category-tag" data-tr="🎮 Oyun (2024)" data-en="🎮 Game (2024)">🎮 Oyun (2024)</span>
+                        <span class="project-category-tag">🎮 Oyun (2024)</span>
                         <h3 class="project-title">Capture Of Clans</h3>
-                        <p class="project-desc" data-tr="Elindeki birlikleri konuşlandırarak rakip yapıları sırayla yıkmayı hedeflediğin gerçek zamanlı strateji oyunu. Asıl hedef: savunmaları çökertip belediye binasını devirmek." data-en="A real-time strategy game where you aim to destroy enemy structures sequentially by deploying your troops. The main goal: collapse defenses and topple the town hall.">Elindeki birlikleri konuşlandırarak rakip yapıları sırayla yıkmayı hedeflediğin gerçek zamanlı strateji oyunu. Asıl hedef: savunmaları çökertip belediye binasını devirmek.</p>
-                        <details class="project-details">
-                            <summary data-tr="Detaylar" data-en="Details">Detaylar</summary>
-                            <div class="details-content">
-                                <strong data-tr="Ne öğrendim?" data-en="What I learned?">Ne öğrendim?</strong>
-                                <p data-tr="[Buraya ne öğrendiğinizi yazabilirsiniz]" data-en="[Write what you learned here]">[Buraya ne öğrendiğinizi yazabilirsiniz]</p>
-                                <strong data-tr="Teknik zorluk:" data-en="Technical challenge:">Teknik zorluk:</strong>
-                                <p data-tr="[Buraya teknik zorlukları yazabilirsiniz]" data-en="[Write technical challenges here]">[Buraya teknik zorlukları yazabilirsiniz]</p>
-                            </div>
-                        </details>
+                        <p class="project-desc">Yapısal ve tutarlı sistemler üzerine inşa edilmiş, oyuncuya net ve ilgi çekici stratejik etkileşimler sunan bir strateji oyunu projesi.</p>
                         <div class="project-tech">
                             <span class="tech-tag">Unity</span>
                             <span class="tech-tag">C#</span>
@@ -415,7 +318,7 @@
                 </article>
 
                 <!-- The Story of Edward N. Lorenz -->
-                <article class="project-card" data-category="gamejam">
+                <article class="project-card" data-category="game">
                     <div class="project-image">
                         <img src="assets/edward.png" alt="The Story of Edward N. Lorenz" class="project-img">
                         <div class="project-overlay">
@@ -426,29 +329,18 @@
                     </div>
                     <div class="project-info">
                         <span class="project-category-tag">🎮 Game Jam (72 Saat)</span>
-                        <div class="gamejam-badge" data-tr="🏆 Sonuç: —" data-en="🏆 Result: —">🏆 Sonuç: —</div>
                         <h3 class="project-title">The Story of Edward N. Lorenz</h3>
-                        <p class="project-desc" data-tr="Güçlü bir hikaye anlatımını temel alan 3D story-driven oyun. Sınırlı sürede derinlikli bir deneyim sunmaya odaklanır." data-en="A 3D story-driven game based on powerful storytelling. Focuses on delivering a deep experience in a limited time.">Güçlü bir hikaye anlatımını temel alan 3D story-driven oyun. Sınırlı sürede derinlikli bir deneyim sunmaya odaklanır.</p>
-                        <details class="project-details">
-                            <summary data-tr="Detaylar" data-en="Details">Detaylar</summary>
-                            <div class="details-content">
-                                <strong data-tr="Ne öğrendim?" data-en="What I learned?">Ne öğrendim?</strong>
-                                <p data-tr="[Buraya ne öğrendiğinizi yazabilirsiniz]" data-en="[Write what you learned here]">[Buraya ne öğrendiğinizi yazabilirsiniz]</p>
-                                <strong data-tr="Teknik zorluk:" data-en="Technical challenge:">Teknik zorluk:</strong>
-                                <p data-tr="[Buraya teknik zorlukları yazabilirsiniz]" data-en="[Write technical challenges here]">[Buraya teknik zorlukları yazabilirsiniz]</p>
-                            </div>
-                        </details>
+                        <p class="project-desc">Güçlü bir hikaye anlatımını temel alan 3D story-driven oyun. Sınırlı sürede derinlikli bir deneyim sunmaya odaklanır.</p>
                         <div class="project-tech">
                             <span class="tech-tag">Unity</span>
                             <span class="tech-tag">C#</span>
                             <span class="tech-tag">3D Narrative</span>
                         </div>
-                        <div class="itch-stats"><span title="Görüntülenme">👁️ —</span> <span title="İndirme">⬇️ —</span></div>
                     </div>
                 </article>
 
                 <!-- Arzu -->
-                <article class="project-card" data-category="gamejam">
+                <article class="project-card" data-category="game">
                     <div class="project-image">
                         <img src="assets/Arzu.png" alt="Arzu" class="project-img">
                         <div class="project-overlay">
@@ -459,28 +351,17 @@
                     </div>
                     <div class="project-info">
                         <span class="project-category-tag">🎮 Game Jam (72 Saat)</span>
-                        <div class="gamejam-badge" data-tr="🏆 Sonuç: —" data-en="🏆 Result: —">🏆 Sonuç: —</div>
                         <h3 class="project-title">Arzu</h3>
-                        <p class="project-desc" data-tr="2022'de geliştirilmiş, sinematik sunum ve diyalog sistemlerine odaklanan 3D anlatı odaklı (narrative-driven) bir oyun." data-en="A 3D narrative-driven game developed in 2022, focusing on cinematic presentation and dialogue systems.">2022'de geliştirilmiş, sinematik sunum ve diyalog sistemlerine odaklanan 3D anlatı odaklı (narrative-driven) bir oyun.</p>
-                        <details class="project-details">
-                            <summary data-tr="Detaylar" data-en="Details">Detaylar</summary>
-                            <div class="details-content">
-                                <strong data-tr="Ne öğrendim?" data-en="What I learned?">Ne öğrendim?</strong>
-                                <p data-tr="[Buraya ne öğrendiğinizi yazabilirsiniz]" data-en="[Write what you learned here]">[Buraya ne öğrendiğinizi yazabilirsiniz]</p>
-                                <strong data-tr="Teknik zorluk:" data-en="Technical challenge:">Teknik zorluk:</strong>
-                                <p data-tr="[Buraya teknik zorlukları yazabilirsiniz]" data-en="[Write technical challenges here]">[Buraya teknik zorlukları yazabilirsiniz]</p>
-                            </div>
-                        </details>
+                        <p class="project-desc">2022'de geliştirilmiş, sinematik sunum ve diyalog sistemlerine odaklanan 3D anlatı odaklı (narrative-driven) bir oyun.</p>
                         <div class="project-tech">
                             <span class="tech-tag">Unity</span>
                             <span class="tech-tag">C#</span>
                         </div>
-                        <div class="itch-stats"><span title="Görüntülenme">👁️ —</span> <span title="İndirme">⬇️ —</span></div>
                     </div>
                 </article>
 
                 <!-- Like a Parasite in My Head -->
-                <article class="project-card" data-category="gamejam">
+                <article class="project-card" data-category="game">
                     <div class="project-image">
                         <img src="assets/parasite.png" alt="Like a Parasite in My Head" class="project-img">
                         <div class="project-overlay">
@@ -491,24 +372,13 @@
                     </div>
                     <div class="project-info">
                         <span class="project-category-tag">🎮 Game Jam (72 Saat)</span>
-                        <div class="gamejam-badge" data-tr="🏆 Sonuç: —" data-en="🏆 Result: —">🏆 Sonuç: —</div>
                         <h3 class="project-title">Like a Parasite in My Head</h3>
-                        <p class="project-desc" data-tr="Yenilikçi oynanış mekanikleri sunan, oyuncuya özgün bir gizlilik deneyimi yaşatmayı hedefleyen 3D FPS Stealth oyunu." data-en="A 3D FPS Stealth game aiming to provide a unique stealth experience with innovative gameplay mechanics.">Yenilikçi oynanış mekanikleri sunan, oyuncuya özgün bir gizlilik deneyimi yaşatmayı hedefleyen 3D FPS Stealth oyunu.</p>
-                        <details class="project-details">
-                            <summary data-tr="Detaylar" data-en="Details">Detaylar</summary>
-                            <div class="details-content">
-                                <strong data-tr="Ne öğrendim?" data-en="What I learned?">Ne öğrendim?</strong>
-                                <p data-tr="[Buraya ne öğrendiğinizi yazabilirsiniz]" data-en="[Write what you learned here]">[Buraya ne öğrendiğinizi yazabilirsiniz]</p>
-                                <strong data-tr="Teknik zorluk:" data-en="Technical challenge:">Teknik zorluk:</strong>
-                                <p data-tr="[Buraya teknik zorlukları yazabilirsiniz]" data-en="[Write technical challenges here]">[Buraya teknik zorlukları yazabilirsiniz]</p>
-                            </div>
-                        </details>
+                        <p class="project-desc">Yenilikçi oynanış mekanikleri sunan, oyuncuya özgün bir gizlilik deneyimi yaşatmayı hedefleyen 3D FPS Stealth oyunu.</p>
                         <div class="project-tech">
                             <span class="tech-tag">Unity</span>
                             <span class="tech-tag">C#</span>
                             <span class="tech-tag">Stealth</span>
                         </div>
-                        <div class="itch-stats"><span title="Görüntülenme">👁️ —</span> <span title="İndirme">⬇️ —</span></div>
                     </div>
                 </article>
 
@@ -520,10 +390,10 @@
     <section id="contact" class="section contact">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag" data-tr="&lt;iletişim&gt;" data-en="&lt;contact&gt;">&lt;iletişim&gt;</span>
-                <h2 class="section-title" data-tr="Birlikte Çalışalım" data-en="Let's Work Together">Birlikte Çalışalım</h2>
+                <span class="section-tag">&lt;iletişim&gt;</span>
+                <h2 class="section-title">Birlikte Çalışalım</h2>
                 <div class="section-line"></div>
-                <p class="section-subtitle" data-tr="Yeni fırsatlara ve heyecan verici oyun projelerine açığım." data-en="I am open to new opportunities and exciting game projects.">Yeni fırsatlara ve heyecan verici oyun projelerine açığım.</p>
+                <p class="section-subtitle">Yeni fırsatlara ve heyecan verici oyun projelerine açığım.</p>
             </div>
             <div class="contact-grid">
                 <div class="contact-info">
@@ -532,7 +402,7 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
                         </div>
                         <div>
-                            <h4 data-tr="E-posta" data-en="Email">E-posta</h4>
+                            <h4>E-posta</h4>
                             <a href="mailto:mahmocanbasar47@gmail.com" class="contact-link">mahmocanbasar47@gmail.com</a>
                         </div>
                     </div>
@@ -541,8 +411,8 @@
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
                         </div>
                         <div>
-                            <h4 data-tr="Lokasyon" data-en="Location">Lokasyon</h4>
-                            <span class="contact-text" data-tr="İstanbul, Türkiye" data-en="Istanbul, Turkey">İstanbul, Türkiye</span>
+                            <h4>Lokasyon</h4>
+                            <span class="contact-text">İstanbul, Türkiye</span>
                         </div>
                     </div>
                     <div class="social-links">
@@ -557,31 +427,28 @@
                         </a>
                     </div>
                 </div>
-                
-                <!-- Replace YOUR_FORM_ID with your Formspree form ID -->
-                <form class="contact-form" id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                <form class="contact-form" id="contact-form">
                     <div class="form-group">
                         <input type="text" id="form-name" name="name" required placeholder=" ">
-                        <label for="form-name" data-tr="Adınız" data-en="Name">Adınız</label>
+                        <label for="form-name">Adınız</label>
                         <div class="form-line"></div>
                     </div>
                     <div class="form-group">
                         <input type="email" id="form-email" name="email" required placeholder=" ">
-                        <label for="form-email" data-tr="E-posta" data-en="Email">E-posta</label>
+                        <label for="form-email">E-posta</label>
                         <div class="form-line"></div>
                     </div>
                     <div class="form-group">
                         <textarea id="form-message" name="message" rows="4" required placeholder=" "></textarea>
-                        <label for="form-message" data-tr="Mesajınız" data-en="Your Message">Mesajınız</label>
+                        <label for="form-message">Mesajınız</label>
                         <div class="form-line"></div>
                     </div>
                     <button type="submit" class="btn btn-primary btn-submit">
-                        <span data-tr="Gönder" data-en="Send">Gönder</span>
+                        <span>Gönder</span>
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
                         </svg>
                     </button>
-                    <div id="form-success" class="form-success" hidden data-tr="Mesajınız iletildi! En kısa sürede dönüş yapacağım." data-en="Message sent! I'll get back to you soon.">Mesajınız iletildi! En kısa sürede dönüş yapacağım.</div>
                 </form>
             </div>
         </div>
@@ -594,14 +461,13 @@
                 <a href="#hero" class="footer-logo">
                     <span class="logo-bracket">&lt;</span>MB<span class="logo-bracket">/&gt;</span>
                 </a>
-                <p class="footer-text" data-tr="Kod ile dünyalar ve sistemler inşa ediyorum." data-en="I build worlds and systems with code.">Kod ile dünyalar ve sistemler inşa ediyorum.</p>
+                <p class="footer-text">Kod ile dünyalar ve sistemler inşa ediyorum.</p>
                 <div class="footer-divider"></div>
-                <p class="footer-copyright">&copy; 2026 Mahmocan Başar. <span data-tr="Tüm hakları saklıdır." data-en="All rights reserved.">Tüm hakları saklıdır.</span></p>
+                <p class="footer-copyright">&copy; 2026 Mahmocan Başar. Tüm hakları saklıdır.</p>
             </div>
         </div>
     </footer>
 
     <script src="script.js"></script>
-    <script src="features.js"></script>
 </body>
 </html>

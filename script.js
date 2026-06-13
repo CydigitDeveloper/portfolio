@@ -582,16 +582,46 @@ document.addEventListener('DOMContentLoaded', () => {
         const submitBtn = contactForm.querySelector('.btn-submit');
         const originalContent = submitBtn.innerHTML;
 
-        submitBtn.innerHTML = `<span>Gönderildi! ✓</span>`;
-        submitBtn.style.background = 'linear-gradient(135deg, #22c55e, #16a34a)';
-        submitBtn.style.boxShadow = '0 4px 20px rgba(34, 197, 94, 0.3)';
+        submitBtn.innerHTML = `<span>Gönderiliyor...</span>`;
+        submitBtn.style.opacity = '0.7';
+        submitBtn.style.pointerEvents = 'none';
 
-        setTimeout(() => {
-            submitBtn.innerHTML = originalContent;
-            submitBtn.style.background = '';
-            submitBtn.style.boxShadow = '';
-            contactForm.reset();
-        }, 3000);
+        const formData = new FormData(contactForm);
+
+        fetch("https://formsubmit.co/ajax/mahmocanbasar47@gmail.com", {
+            method: "POST",
+            headers: { 
+                'Accept': 'application/json'
+            },
+            body: formData
+        })
+        .then(response => response.json())
+        .then(data => {
+            submitBtn.innerHTML = `<span>Gönderildi! ✓</span>`;
+            submitBtn.style.background = 'linear-gradient(135deg, #22c55e, #16a34a)';
+            submitBtn.style.boxShadow = '0 4px 20px rgba(34, 197, 94, 0.3)';
+            submitBtn.style.opacity = '1';
+
+            setTimeout(() => {
+                submitBtn.innerHTML = originalContent;
+                submitBtn.style.background = '';
+                submitBtn.style.boxShadow = '';
+                submitBtn.style.pointerEvents = 'auto';
+                contactForm.reset();
+            }, 4000);
+        })
+        .catch(error => {
+            submitBtn.innerHTML = `<span>Hata Oluştu ❌</span>`;
+            submitBtn.style.background = 'linear-gradient(135deg, #ef4444, #dc2626)';
+            submitBtn.style.opacity = '1';
+            console.error(error);
+
+            setTimeout(() => {
+                submitBtn.innerHTML = originalContent;
+                submitBtn.style.background = '';
+                submitBtn.style.pointerEvents = 'auto';
+            }, 3000);
+        });
     });
 
 
